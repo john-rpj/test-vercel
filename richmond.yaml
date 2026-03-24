@@ -1,0 +1,20 @@
+app:
+  slug: test-vercel
+  org: john-rpj
+  type: nextjs
+  port: 3000
+
+domain: test-vercel.rpjlabs.com
+
+auth:
+  provider: cloudflare-access
+
+env: {}
+
+targets:
+  vercel:
+    project_id: null
+    build_command: npm run build
+    node_version: "20"
+
+active_target: vercel
